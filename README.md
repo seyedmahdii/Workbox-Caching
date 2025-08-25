@@ -1,12 +1,13 @@
-# کشینگ حرفه‌ای؛ PWA حالت آفلاین
-
-<img width="1280" height="720" alt="Youtube Thumbnail (16)" src="https://github.com/user-attachments/assets/8578c9ee-e6fb-4d29-8ce1-4a1d8c8aff2e" />
+# استراتژی‌های Caching با Workbox
 
 
+<img width="1280" height="720" alt="Youtube Thumbnail (21)" src="https://github.com/user-attachments/assets/d8df1798-f25f-4d30-bf5e-036c5f153e45" />
 
-توی این ویدیو یه پروژه PWA رو با Next.js پیاده‌سازی می‌کنیم و می‌بینیم چطور میشه با تکنیک‌های کشینگ سرعت لود صفحات رو بالا برد و اپلیکیشن رو توی حالت آفلاین هم قابل استفاده کرد. از مفاهیم اولیه Service Worker و Life Cycle شروع می‌کنیم، معماری App Shell رو بررسی می‌کنیم، assetهای استاتیک و APIها رو کش می‌کنیم و در نهایت Background Sync رو به پروژه اضافه می‌کنیم.
+
+
+ورک‌باکس (Workbox) یک کتابخونه قدرتمند برای ساخت PWA هست که توسط گوگل توسعه داده شده و پکیج‌های معروفی مثل next-pwa هم ازش استفاده می‌کنن. Workbox استراتژی‌های کشینگ، background sync، و پشتیبانی از حالت آفلاین و ... رو خیلی ساده کرده. توی این ویدئو Workbox رو به پروژه اضافه می‌کنیم، فایل‌ها و روت‌های مهم رو precache می‌کنیم، فرایند routing رو بررسی می‌کنیم، assetهای استاتیک و APIهامون رو با استراتژی‌های caching، کش و درنهایت background sync رو اضافه می‌کنیم.
 
 
 
 🎬 **ویدئوی یوتوب**  
-https://www.youtube.com/watch?v=p7CCPI8phWs&list=PL1bBcWODwsLMUPOu1Vz7orH2brAgKlWAU
+https://www.youtube.com/watch?v=-dVW58yqtHQ&list=PL1bBcWODwsLMUPOu1Vz7orH2brAgKlWAU
